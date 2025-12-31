@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HavenLight — هافن لايت</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">Haven<span>Light</span></div>
+      <button class="nav-toggle" aria-label="قائمة التنقل">☰</button>
+      <nav class="site-nav">
+        <a href="#">الرئيسية</a>
+        <a href="#features">الميزات</a>
+        <a href="#gallery">معرض</a>
+        <a href="#contact">اتصل</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>مرحبًا بك في <strong>HavenLight</strong></h1>
+        <p>ملاذ رقمي لتجارب تصميم هادئة ومشرقة — صفحات نظيفة، أداء سريع، وانطباع احترافي.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#features">اكتشف الميزات</a>
+          <a class="btn btn-outline" href="#contact">تواصل معنا</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <div class="container">
+        <h2 class="section-title">لماذا HavenLight</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>تصميم نظيف</h3>
+            <p>تركيز على المحتوى مع واجهات خفيفة وسهلة القراءة.</p>
+          </article>
+          <article class="card">
+            <h3>أداء عالي</h3>
+            <p>صفحات سريعة مع اعتمادية عبر الأجهزة.</p>
+          </article>
+          <article class="card">
+            <h3>جاهز للتخصيص</h3>
+            <p>قابل للتعديل بسهولة ليناسب علامتك التجارية.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+      <div class="container">
+        <h2 class="section-title">معرض مبسّط</h2>
+        <div class="gallery-grid">
+          <div class="thumb">صورة 1</div>
+          <div class="thumb">صورة 2</div>
+          <div class="thumb">صورة 3</div>
+          <div class="thumb">صورة 4</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">تواصل معنا</h2>
+        <form id="contactForm" class="contact-form">
+          <label>
+            الاسم
+            <input type="text" name="name" required>
+          </label>
+          <label>
+            البريد الإلكتروني
+            <input type="email" name="email" required>
+          </label>
+          <label>
+            الرسالة
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="btn">أرسل</button>
+            <button type="reset" class="btn btn-outline">مسح</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> HavenLight — كل الحقوق محفوظة</div>
+      <div class="socials">Designed with ❤️</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
